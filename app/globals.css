@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+/* ─── Mirai brand tokens (matched to mirai-nuts main site) ────────────────── */
+@theme {
+  --color-crimson-50:  #fff0f0;
+  --color-crimson-100: #ffd6d6;
+  --color-crimson-200: #ffaaaa;
+  --color-crimson-300: #d97070;
+  --color-crimson-400: #a03030;
+  --color-crimson-500: #7A0000;
+  --color-crimson-600: #640000;
+  --color-crimson-700: #540000;
+  --color-crimson-800: #400000;
+  --color-crimson-900: #2d0000;
+  --color-crimson-950: #1a0000;
+
+  --color-gold-300: #e8d08a;
+  --color-gold-400: #DFC068;
+  --color-gold-500: #C9A84C;
+  --color-gold-600: #B8922A;
+  --color-gold-700: #9A7A1E;
+
+  --color-cream-50:  #fbfbf0;
+  --color-cream-100: #f5f4e8;
+  --color-cream-200: #ede5d4;
+  --color-cream-300: #d4c9b0;
+  --color-cream-400: #b8a888;
+
+  --color-dark-950: #0d0000;
+  --color-dark-900: #1a0000;
+  --color-dark-800: #2a0000;
+  --color-dark-700: #3d0000;
+
+  --font-heading: var(--font-cormorant);
+  --font-body:    var(--font-inter);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #fbfbf0;
+  color: #1a0000;
+  font-family: var(--font-inter), system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-heading {
+  font-family: var(--font-cormorant), 'Georgia', serif;
+}
+
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #fbfbf0; }
+::-webkit-scrollbar-thumb { background: #C9A84C; border-radius: 3px; }
+
+@keyframes pop-in {
+  0%   { transform: scale(0.6); opacity: 0; }
+  70%  { transform: scale(1.15); }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+.animate-pop { animation: pop-in 0.25s ease-out; }
