@@ -110,7 +110,7 @@ export default function FeedbackPage() {
             and say hi!
           </p>
           <p className="mt-6 text-sm text-cream-400">
-            — Team Mirai 🌰
+            — Team Mirai
           </p>
         </div>
       </main>
