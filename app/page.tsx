@@ -253,7 +253,7 @@ export default function FeedbackPage() {
       </button>
 
         <p className="mt-4 text-center text-xs text-cream-400">
-          Thank you for visiting the Mirai stall 🌰
+          Thank you for visiting Cashew Later 👋
         </p>
       </div>
     </main>
